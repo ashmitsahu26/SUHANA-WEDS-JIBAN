@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #fbf7f0;
+  --ivory-warm: #f4ead9;
+  --champagne: #e6cf9b;
+  --gold: #c9a145;
+  --gold-bright: #e5c670;
+  --gold-deep: #8b6819;
+  --maroon: #5c1122;
+  --maroon-deep: #3a0813;
+  --maroon-soft: #7b1e32;
+  --ink: #2a171b;
+  --ink-muted: #5d3f44;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--ivory);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    background-color: var(--ivory);
+    color: var(--ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+}
+
+/* Luxury Ivory Silk Backdrop */
+.bg-ivory-silk {
+  background-color: #fbf7f0;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(212, 175, 55, 0.11) 0%, transparent 45%),
+    radial-gradient(circle at 82% 85%, rgba(122, 25, 45, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 50% 45%, rgba(255, 252, 245, 0.9) 0%, rgba(244, 234, 217, 0.55) 100%);
+}
+
+/* Royal Maroon Velvet Backdrop */
+.bg-royal-maroon {
+  background-color: #460b19;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.16) 0%, transparent 58%),
+    radial-gradient(circle at 15% 80%, rgba(145, 32, 56, 0.45) 0%, transparent 55%),
+    linear-gradient(180deg, #560f20 0%, #3d0814 55%, #2a040c 100%);
+}
+
+/* Metallic Champagne Gold Text Foil */
+.text-gold-foil {
+  background: linear-gradient(
+    130deg,
+    #8e6617 0%,
+    #c89f3c 25%,
+    #f7e29c 48%,
+    #cfa543 70%,
+    #7f5a12 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6s ease-in-out infinite;
+}
+
+.text-gold-foil-light {
+  background: linear-gradient(
+    130deg,
+    #d6b35c 0%,
+    #fff1be 38%,
+    #e2be62 65%,
+    #c59b38 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6s ease-in-out infinite;
+}
+
+@keyframes goldShimmer {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Shimmer Button Sweep */
+@keyframes buttonSheen {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+.btn-gold-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-gold-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 250, 225, 0.55),
+    transparent
+  );
+  animation: buttonSheen 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* 3D Palace Doors Perspective */
+.palace-perspective {
+  perspective: 1800px;
+  perspective-origin: 50% 50%;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Royal Gold Filigree Border */
+.royal-card-border {
+  border: 1px solid rgba(201, 161, 69, 0.42);
+  box-shadow:
+    0 20px 55px -18px rgba(58, 8, 19, 0.16),
+    inset 0 0 0 1px rgba(255, 248, 232, 0.65);
+}
+
+/* Floating Petal Animation */
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg) scale(0.9);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--petal-opacity, 0.65);
+  }
+  50% {
+    transform: translate3d(var(--petal-sway, 36px), 48vh, 0) rotate(170deg) scale(1);
+  }
+  88% {
+    opacity: var(--petal-opacity, 0.65);
+  }
+  100% {
+    transform: translate3d(calc(var(--petal-sway, 36px) * -0.6), 108vh, 0) rotate(340deg) scale(0.88);
+    opacity: 0;
+  }
+}
+
+.animate-petal {
+  animation: petalDrift var(--petal-duration, 14s) linear infinite;
+  animation-delay: var(--petal-delay, 0s);
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-petal,
+  .btn-gold-sheen::after,
+  .text-gold-foil,
+  .text-gold-foil-light {
+    animation: none !important;
+  }
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f5ede0;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c9a145, #7b1e32);
+  border-radius: 9999px;
+}
