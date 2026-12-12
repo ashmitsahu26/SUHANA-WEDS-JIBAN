@@ -31,6 +31,8 @@ const plusJakarta = Plus_Jakarta_Sans({
 function resolveSiteUrl(): URL {
   const explicit = process.env.NEXT_PUBLIC_SITE_URL;
   if (explicit) return new URL(explicit);
+  const netlifyUrl = process.env.URL || process.env.DEPLOY_PRIME_URL;
+  if (netlifyUrl) return new URL(netlifyUrl);
   const vercelProd = process.env.VERCEL_PROJECT_PRODUCTION_URL;
   if (vercelProd) return new URL(`https://${vercelProd}`);
   const vercelUrl = process.env.VERCEL_URL;
