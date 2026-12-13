@@ -48,20 +48,20 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: resolveSiteUrl(),
-  title: "Suhana & Jiban — Wedding Invitation | 14 December 2026",
+  title: "Suhana & Jiban — Engagement Invitation | 14 December 2026",
   description:
-    "With love, we invite you to celebrate the wedding of Suhana & Jiban on 14 December 2026, 12 PM onwards at MM Royal Palace, Bhawanipatna.",
+    "With love, we invite you to celebrate the engagement of Suhana & Jiban on 14 December 2026, 12 PM onwards at MM Royal Palace, Bhawanipatna.",
   openGraph: {
-    title: "Suhana & Jiban — Royal Wedding Invitation",
+    title: "Suhana & Jiban — Royal Engagement Invitation",
     description:
       "14 December 2026 • 12 PM onwards • MM Royal Palace, Bhawanipatna. Join us with your blessings and love.",
     type: "website",
     locale: "en_IN",
-    siteName: "Suhana & Jiban Wedding Invitation",
+    siteName: "Suhana & Jiban Engagement Invitation",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Suhana & Jiban — Wedding Invitation",
+    title: "Suhana & Jiban — Engagement Invitation",
     description:
       "14 December 2026 • 12 PM onwards • MM Royal Palace, Bhawanipatna.",
   },

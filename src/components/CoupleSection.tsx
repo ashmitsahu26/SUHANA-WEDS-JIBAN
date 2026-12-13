@@ -70,7 +70,7 @@ function PersonCard({
 export function CoupleSection() {
   return (
     <section
-      id="bride-and-groom"
+      id="the-couple"
       className="relative py-20 sm:py-28 px-4 sm:px-8 overflow-hidden"
     >
       <div className="mx-auto max-w-6xl">
@@ -83,10 +83,10 @@ export function CoupleSection() {
           className="text-center max-w-2xl mx-auto"
         >
           <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.34em] text-[#8b6819]">
-            The Happy Couple
+            With Family Blessings
           </p>
           <h2 className="mt-2 font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-[#4b0d1b]">
-            Bride &amp; Groom
+            The Couple
           </h2>
           <GoldDivider className="my-4 max-w-xs" />
           <p className="text-sm sm:text-base text-[#5d3f44] leading-relaxed">
@@ -98,7 +98,7 @@ export function CoupleSection() {
         {/* Cards Layout */}
         <div className="mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] items-center gap-8 lg:gap-6">
           <PersonCard
-            roleLabel="The Bride"
+            roleLabel="Bride-to-Be"
             name={WEDDING_DETAILS.bride.name}
             parentsLine={WEDDING_DETAILS.bride.parentsLine}
             photoSrc={FEATURED_PHOTOS.bride}
@@ -119,12 +119,12 @@ export function CoupleSection() {
               <Heart className="h-6 w-6 sm:h-7 sm:w-7 fill-[#e5c670]/25 text-[#e5c670]" />
             </div>
             <span className="mt-2 font-script text-3xl text-[#8b6819]">
-              Weds
+              Forever
             </span>
           </motion.div>
 
           <PersonCard
-            roleLabel="The Groom"
+            roleLabel="Groom-to-Be"
             name={WEDDING_DETAILS.groom.name}
             parentsLine={WEDDING_DETAILS.groom.parentsLine}
             photoSrc={FEATURED_PHOTOS.groom}

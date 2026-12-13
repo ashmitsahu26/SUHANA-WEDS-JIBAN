@@ -43,9 +43,9 @@ function pad(n: number): string {
 
 export function buildWhatsAppShareUrl(pageUrl: string): string {
   const message = [
-    "Shubh Vivah — Wedding Invitation",
+    "Engagement Invitation",
     "",
-    `With the blessings of our families, we joyfully invite you to celebrate the wedding of ${WEDDING_DETAILS.bride.name} & ${WEDDING_DETAILS.groom.name}.`,
+    `With the blessings of our families, we joyfully invite you to celebrate the engagement of ${WEDDING_DETAILS.bride.name} & ${WEDDING_DETAILS.groom.name}.`,
     "",
     `Date: ${WEDDING_DETAILS.dateDisplay}`,
     `Time: ${WEDDING_DETAILS.timeDisplay}`,
@@ -80,15 +80,15 @@ export function WeddingDetailsSection() {
     const ics = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Suhana and Jiban//Wedding Invitation//EN",
+      "PRODID:-//Suhana and Jiban//Engagement Invitation//EN",
       "BEGIN:VEVENT",
-      "UID:suhana-jiban-20261214@wedding",
+      "UID:suhana-jiban-engagement-20261214",
       "DTSTAMP:20261201T000000Z",
       "DTSTART:20261214T063000Z",
       "DTEND:20261214T163000Z",
-      `SUMMARY:Wedding of ${WEDDING_DETAILS.bride.name} & ${WEDDING_DETAILS.groom.name}`,
+      `SUMMARY:Engagement of ${WEDDING_DETAILS.bride.name} & ${WEDDING_DETAILS.groom.name}`,
       `LOCATION:${WEDDING_DETAILS.fullVenue}`,
-      `DESCRIPTION:With love, we invite you to the wedding of ${WEDDING_DETAILS.bride.name} (${WEDDING_DETAILS.bride.parentsLine}) and ${WEDDING_DETAILS.groom.name} (${WEDDING_DETAILS.groom.parentsLine}).`,
+      `DESCRIPTION:With love, we invite you to the engagement of ${WEDDING_DETAILS.bride.name} (${WEDDING_DETAILS.bride.parentsLine}) and ${WEDDING_DETAILS.groom.name} (${WEDDING_DETAILS.groom.parentsLine}).`,
       "END:VEVENT",
       "END:VCALENDAR",
     ].join("\r\n");
@@ -97,7 +97,7 @@ export function WeddingDetailsSection() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "Suhana-Jiban-Wedding.ics";
+    link.download = "Suhana-Jiban-Engagement.ics";
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -118,7 +118,7 @@ export function WeddingDetailsSection() {
 
   return (
     <section
-      id="wedding-details"
+      id="engagement-details"
       className="relative py-20 sm:py-28 px-4 sm:px-8 overflow-hidden"
     >
       <div className="mx-auto max-w-5xl">
@@ -134,7 +134,7 @@ export function WeddingDetailsSection() {
             Save The Date
           </p>
           <h2 className="mt-2 font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-[#4b0d1b]">
-            The Wedding Celebration
+            The Engagement Celebration
           </h2>
           <GoldDivider className="my-4 max-w-xs" />
         </motion.div>
@@ -150,7 +150,7 @@ export function WeddingDetailsSection() {
           {countdown.celebrating ? (
             <div className="mx-auto max-w-xl rounded-2xl border border-[#c9a145]/60 bg-gradient-to-r from-[#5c1122] via-[#74162b] to-[#5c1122] px-6 py-6 text-center text-[#f8e6ad] shadow-xl">
               <p className="font-display text-2xl sm:text-3xl italic">
-                The Wedding Celebration Has Begun
+                The Engagement Celebration Has Begun
               </p>
               <p className="mt-1 text-xs uppercase tracking-[0.25em] text-[#e5c670]">
                 {WEDDING_DETAILS.dateDisplay} &bull; {WEDDING_DETAILS.fullVenue}
@@ -189,7 +189,7 @@ export function WeddingDetailsSection() {
           <CornerFiligree position="br" />
 
           <span className="inline-block rounded-full border border-[#c9a145]/45 bg-[#fbf4e4] px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.28em] text-[#7b1e32]">
-            Wedding Ceremony
+            Engagement Ceremony
           </span>
 
           <h3 className="mt-4 font-display text-3xl sm:text-4xl font-semibold text-[#4b0d1b]">
@@ -222,7 +222,7 @@ export function WeddingDetailsSection() {
               <p className="mt-1.5 font-display text-2xl font-semibold text-[#3f141e]">
                 {WEDDING_DETAILS.timeDisplay}
               </p>
-              <p className="mt-0.5 text-xs text-[#6d4b52]">Auspicious Muhurat</p>
+              <p className="mt-0.5 text-xs text-[#6d4b52]">Celebration Begins</p>
             </div>
 
             <div className="flex flex-col items-center rounded-2xl border border-[#c9a145]/30 bg-[#fbf6ec]/80 px-5 py-6">

@@ -170,7 +170,7 @@ export function PalaceDoors({
           className="fixed inset-0 z-50 palace-perspective overflow-hidden bg-[#fbf7f0]/15 select-none"
           role="dialog"
           aria-modal="true"
-          aria-label="Royal Wedding Invitation Entrance"
+          aria-label="Royal Engagement Invitation Entrance"
         >
           {/* Golden Warm Light Bloom behind doors as they part */}
           <motion.div
@@ -234,7 +234,7 @@ export function PalaceDoors({
               <RoyalCrest size="md" dark />
 
               <p className="mt-5 text-[11px] sm:text-xs font-medium uppercase tracking-[0.34em] text-[#e5c670]">
-                Shubh Vivah
+                Engagement Invitation
               </p>
 
               <h1 className="mt-2 font-display text-4xl sm:text-5xl font-semibold tracking-wide text-gold-foil-light">

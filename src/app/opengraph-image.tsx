@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Suhana & Jiban — Wedding Invitation | 14 December 2026";
+export const alt = "Suhana & Jiban — Engagement Invitation | 14 December 2026";
 export const size = {
   width: 1200,
   height: 630,
@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
             marginBottom: 22,
           }}
         >
-          Shubh Vivah • Wedding Invitation
+          Engagement Invitation
         </div>
 
         <div

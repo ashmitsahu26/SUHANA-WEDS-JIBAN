@@ -47,7 +47,7 @@ export function HeroSection({ doorsOpened }: HeroSectionProps) {
           className="flex flex-col items-center"
         >
           <span className="inline-flex items-center gap-2 rounded-full border border-[#c9a145]/45 bg-[#fffaf0]/80 px-4 py-1.5 text-[11px] sm:text-xs font-medium uppercase tracking-[0.3em] text-[#7b1e32] shadow-sm">
-            Shubh Vivah
+            Engagement Celebration
           </span>
           <p className="mt-4 font-display text-base sm:text-lg italic tracking-wide text-[#5d3f44]">
             Together with the blessings of our families
@@ -148,7 +148,7 @@ export function HeroSection({ doorsOpened }: HeroSectionProps) {
 
         {/* Scroll Cue */}
         <motion.a
-          href="#bride-and-groom"
+          href="#the-couple"
           initial={{ opacity: 0 }}
           animate={doorsOpened ? { opacity: 1 } : { opacity: 0 }}
           transition={{ duration: 0.9, delay: 0.9 }}
